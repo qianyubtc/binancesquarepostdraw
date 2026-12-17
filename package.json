@@ -1,0 +1,23 @@
+{
+  "name": "binancesquarepostdraw-core",
+  "version": "1.0.0",
+  "description": "币安广场帖子抽奖助手核心随机与筛选引擎（安全与公平性审计源码） · 芊羽Wing",
+  "author": {
+    "name": "芊羽Wing",
+    "url": "https://qianyuwing.com"
+  },
+  "homepage": "https://bnb.fm/tc",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qianyubtc/binancesquarepostdraw.git"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  }
+}

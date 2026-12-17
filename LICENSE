@@ -1,0 +1,23 @@
+Source-Available Security & Fairness Audit License (All Rights Reserved)
+源码可见安全与公平性审计许可声明（保留全部权利）
+
+Copyright (c) 2026 芊羽Wing (https://bnb.fm | https://qianyuwing.com)
+All Rights Reserved.
+
+1. 公开目的（Purpose）
+   本仓库公开「币安广场帖子抽奖助手」的前端核心抽奖算法、评论筛选漏斗、候选池指纹计算与安全导出逻辑，唯一目的是供发帖创作者、参与用户及安全审查人员审阅代码，核验开奖算法的数学公平性（Web Crypto 真随机无放回抽样、无内定与黑箱）以及前端免登录、零账号权限、零隐私采集的安全承诺。本仓库不属于 OSI 定义的自由开源许可（如 MIT / Apache / GPL），不包含开奖视觉动效、公示海报排版渲染、页面样式与服务端评论采集/短链/快照后端源码。
+
+2. 允许范围（Permitted Use）
+   您仅可出于个人学习、公平性验证与安全审计之目的浏览、下载、阅读并运行本仓库中的测试代码。
+
+3. 明确禁止（Restrictions）
+   未经著作权人「芊羽Wing」事先书面授权，严禁任何个人或组织：
+   - 复制、修改、二次打包、重新部署或镜像本仓库代码及其衍生作品；
+   - 将本代码用于任何商业用途、第三方抽奖站点或竞品开发；
+   - 移除、篡改或隐匿本许可文件及各源码文件中的作者署名与版权声明。
+
+4. 免责声明（Disclaimer）
+   本软件按“现状”（AS IS）提供，不附带任何明示或暗示的担保。在线使用请认准官方地址 https://bnb.fm/tc 与 https://bnb.fm/tools/tc。
+
+Contact / Author: 芊羽Wing
+Website: https://bnb.fm | https://qianyuwing.com
